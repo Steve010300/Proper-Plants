@@ -1,0 +1,13 @@
+.plantShop {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+    padding: 1rem;
+    /* justify-content: space-between; */
+}
+
+h1 {
+    margin: 1rem;
+    font-size: 2rem;
+}

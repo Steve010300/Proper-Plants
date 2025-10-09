@@ -1,0 +1,57 @@
+.cart {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.cart h2 {
+  margin-bottom: 1rem;
+}
+
+.cart ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cart-item:not(:last-child) {
+  border-bottom: none;
+}
+
+.cart-item p {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+
+.cart-item {
+  border: 1px solid #eee;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.cart-item-quantity {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.cart-item-quantity button {
+  border: 1px solid #555;
+  border-radius: 4px;
+  padding: 0.25rem;
+}
+
+.cart-item-quantity span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
